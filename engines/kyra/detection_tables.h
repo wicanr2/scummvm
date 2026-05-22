@@ -1995,6 +1995,20 @@ const KYRAGameDescription adGameDescs[] = {
 		EOB_FLAGS
 	},
 
+	{	// Chinese fan translation (Big5) — triggers ZH_TWN when ceob.pat is present alongside the game files
+		{
+			"eob",
+			"Extracted",
+			AD_ENTRY2s("EOBDATA3.PAK", "61aff543131bd61a8b7d7dc901a8278b", AD_NO_SIZE,
+					   "ceob.pat",     NULL,                               AD_NO_SIZE),
+			Common::ZH_TWN,
+			Common::kPlatformDOS,
+			ADGF_NO_FLAGS,
+			GUIO12(GUIO_NOSPEECH, GUIO_MIDIADLIB, GUIO_MIDIPCSPK, GUIO_MIDIPCJR, GUIO_RENDERVGA, GUIO_RENDEREGA, GUIO_RENDERCGA, GAMEOPTION_EOB_HPGRAPHS, GAMEOPTION_EOB_MOUSESWAP, GAMEOPTION_EOB_ADDRULES, GAMEOPTION_EOB_RELOAD, GAMEOPTION_EOB_NPCPATCH)
+		},
+		EOB_FLAGS
+	},
+
 	{
 		{
 			"eob",

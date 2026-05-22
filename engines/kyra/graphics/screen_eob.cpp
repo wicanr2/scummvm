@@ -188,7 +188,7 @@ bool Screen_EoB::init() {
 		}
 		_cpsFilePattern += cpsExt[ci];
 
-		if (_vm->game() == GI_EOB2 && _vm->gameFlags().lang == Common::Language::ZH_TWN) {
+		if ((_vm->game() == GI_EOB2 || _vm->game() == GI_EOB1) && _vm->gameFlags().lang == Common::Language::ZH_TWN) {
 			Common::File f;
 			if (!f.open("ceob.pat"))
 				return false;
@@ -1751,7 +1751,7 @@ bool Screen_EoB::loadFont(FontId fontId, const char *filename) {
 	} else if (_isSegaCD) {
 		fnt = new SegaCDFont(_vm->gameFlags().lang, _vm->staticres()->loadRawDataBe16(kEoB1Ascii2SjisTable1, temp), _vm->staticres()->loadRawDataBe16(kEoB1Ascii2SjisTable2, temp),
 			_vm->staticres()->loadRawData(kEoB1CharWidthTable1, temp), _vm->staticres()->loadRawData(kEoB1CharWidthTable2, temp), _vm->staticres()->loadRawData(kEoB1CharWidthTable3, temp));
-	} else if (fontId == FID_CHINESE_FNT && _vm->game() == GI_EOB2 && _vm->gameFlags().lang == Common::ZH_TWN) {
+	} else if (fontId == FID_CHINESE_FNT && (_vm->game() == GI_EOB2 || _vm->game() == GI_EOB1) && _vm->gameFlags().lang == Common::ZH_TWN) {
 		// We wrap all fonts in Big5 support but FID_CHINESE additionally attempts to match height
 		OldDOSFont *ofnt = new OldDOSFont(_useHiResEGADithering ? Common::kRenderVGA : _renderMode, 12, false);
 		ofnt->loadPCBIOSTall();
