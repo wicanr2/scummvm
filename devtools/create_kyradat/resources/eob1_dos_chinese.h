@@ -5,7 +5,7 @@
 static const char *const kEoB1ChargenStrings1DOSChinese[9] = {
 	"\xb6\xa4\xa5\xee\xa4\x77\xa7\xb9\xa6\xa8\xa1\x43\r\xbf\xef PLAY \xab\xf6\xb6\x73\r\xa9\xce\xab\xf6 P \xc1\xe4\r\xb6\x7d\xa9\x6c\xb9\x43\xc0\xb8\xa1\x43", /* "隊伍已完成。選按鈕或按鍵開始遊戲。" */
 	"          ",
-	"AC\rHP\rLVL",
+	"\xa8\xbe\r\xa9\x52\r\xaf\xc5", /* "防命級" */
 	"%s\r%d\r%d\r%d\r%d\r%d",
 	"%d\r%d",
 	"%d",
@@ -34,12 +34,12 @@ static const char *const kEoB1ChargenStrings2DOSChinese[12] = {
 static const StringListProvider kEoB1ChargenStrings2DOSChineseProvider = { ARRAYSIZE(kEoB1ChargenStrings2DOSChinese), kEoB1ChargenStrings2DOSChinese };
 
 static const char *const kEoB1ChargenStatStringsDOSChinese[12] = {
-	"STR",
-	"INT",
-	"WIS",
-	"DEX",
-	"CON",
-	"CHA",
+	"\xa4\x4f", /* "力" */
+	"\xb4\xbc", /* "智" */
+	"\xbc\x7a", /* "慧" */
+	"\xb1\xd3", /* "敏" */
+	"\xc5\xe9", /* "體" */
+	"\xbe\x79", /* "魅" */
 	"\xa4\x4f\xb6\x71", /* "力量" */
 	"\xb4\xbc\xa4\x4f", /* "智力" */
 	"\xb4\xbc\xbc\x7a", /* "智慧" */
@@ -264,7 +264,7 @@ static const char *const kEoB1ItemSuffixStringsWandsDOSChinese[7] = {
 	"\xa6\x42\xc1\xf7", /* "冰霜" */
 	"\xaa\x76\xc2\xa1", /* "治癒" */
 	"\xa4\xf5\xb2\x79\xb3\x4e", /* "火球術" */
-	"Silvias",
+	"\xa7\xc6\xba\xb8\xba\xfb\xa8\xc8", /* "希爾維亞" */
 	"\xc5\x5d\xaa\x6b\xad\xb8\xbc\x75", /* "魔法飛彈" */
 };
 
@@ -273,7 +273,7 @@ static const StringListProvider kEoB1ItemSuffixStringsWandsDOSChineseProvider = 
 static const char *const kEoB1RipItemStringsDOSChinese[3] = {
 	"%s \xa5\xa2\xa5\x68\xa6\x6f\xaa\xba ", /* "失去她的" */
 	"%s \xa5\xa2\xa5\x68\xa5\x4c\xaa\xba ", /* "失去他的" */
-	".\r",
+	"\xa1\x43\r", /* "。" */
 };
 
 static const StringListProvider kEoB1RipItemStringsDOSChineseProvider = { ARRAYSIZE(kEoB1RipItemStringsDOSChinese), kEoB1RipItemStringsDOSChinese };
@@ -319,13 +319,13 @@ static const char *const kEoB1PatternGrFix2DOSChinese[1] = {
 static const StringListProvider kEoB1PatternGrFix2DOSChineseProvider = { ARRAYSIZE(kEoB1PatternGrFix2DOSChinese), kEoB1PatternGrFix2DOSChinese };
 
 static const char *const kEoB1ValidateArmorStringDOSChinese[1] = {
-	"%s can't wear that type of armor.\r",
+	"%s\xa4\xa3\xaf\xe0\xac\xef\xc0\xb9\xa6\xb9\xc3\xfe\xb2\xaf\xa5\xd2\xa1\x43\r", /* "不能穿戴此類盔甲。" */
 };
 
 static const StringListProvider kEoB1ValidateArmorStringDOSChineseProvider = { ARRAYSIZE(kEoB1ValidateArmorStringDOSChinese), kEoB1ValidateArmorStringDOSChinese };
 
 static const char *const kEoB1ValidateNoDropStringDOSChinese[1] = {
-	"You cant put that item there.\r",
+	"\xa4\xa3\xaf\xe0\xb1\x4e\xaa\xab\xab\x7e\xa9\xf1\xa6\x62\xa8\xba\xb8\xcc\xa1\x43\r", /* "不能將物品放在那裡。" */
 };
 
 static const StringListProvider kEoB1ValidateNoDropStringDOSChineseProvider = { ARRAYSIZE(kEoB1ValidateNoDropStringDOSChinese), kEoB1ValidateNoDropStringDOSChinese };
@@ -345,15 +345,15 @@ static const char *const kEoB1WandStringsDOSChinese[2] = {
 static const StringListProvider kEoB1WandStringsDOSChineseProvider = { ARRAYSIZE(kEoB1WandStringsDOSChinese), kEoB1WandStringsDOSChinese };
 
 static const char *const kEoB1ItemMisuseStringsDOSChinese[3] = {
-	"%s can not use this item.\r",
-	"This item automatically used when worn.\r",
-	"This item is not used in this way.\r",
+	"%s\xb5\x4c\xaa\x6b\xa8\xcf\xa5\xce\xa6\xb9\xaa\xab\xab\x7e\xa1\x43\r", /* "無法使用此物品。" */
+	"\xa6\xb9\xaa\xab\xab\x7e\xac\xef\xc0\xb9\xae\xc9\xa6\xdb\xb0\xca\xa8\xcf\xa5\xce\xa1\x43\r", /* "此物品穿戴時自動使用。" */
+	"\xa6\xb9\xaa\xab\xab\x7e\xa4\xa3\xaf\xe0\xb3\x6f\xbc\xcb\xa8\xcf\xa5\xce\xa1\x43\r", /* "此物品不能這樣使用。" */
 };
 
 static const StringListProvider kEoB1ItemMisuseStringsDOSChineseProvider = { ARRAYSIZE(kEoB1ItemMisuseStringsDOSChinese), kEoB1ItemMisuseStringsDOSChinese };
 
 static const char *const kEoB1TakenStringsDOSChinese[1] = {
-	" taken.\r",
+	" \xa4\x77\xae\xb3\xa1\x43\r", /* "已拿。" */
 };
 
 static const StringListProvider kEoB1TakenStringsDOSChineseProvider = { ARRAYSIZE(kEoB1TakenStringsDOSChinese), kEoB1TakenStringsDOSChinese };
@@ -373,7 +373,7 @@ static const StringListProvider kEoB1PotionEffectStringsDOSChineseProvider = { A
 
 static const char *const kEoB1YesNoStringsDOSChinese[2] = {
 	"\xac\x4f", /* "是" */
-	"no",
+	"\xa7\x5f", /* "否" */
 };
 
 static const StringListProvider kEoB1YesNoStringsDOSChineseProvider = { ARRAYSIZE(kEoB1YesNoStringsDOSChinese), kEoB1YesNoStringsDOSChinese };
@@ -429,7 +429,7 @@ static const char *const kEoB1MenuStringsSaveLoadDOSChinese[8] = {
 static const StringListProvider kEoB1MenuStringsSaveLoadDOSChineseProvider = { ARRAYSIZE(kEoB1MenuStringsSaveLoadDOSChinese), kEoB1MenuStringsSaveLoadDOSChinese };
 
 static const char *const kEoB1MenuStringsOnOffDOSChinese[2] = {
-	"ON",
+	"\xb6\x7d", /* "開" */
 	"\xc3\xf6", /* "關" */
 };
 
@@ -452,7 +452,7 @@ static const char *const kEoB1MenuStringsSpellsDOSChinese[17] = {
 	"\xb2\x4d\xaa\xc5", /* "清空" */
 	"\xa5\x69\xa5\xce\xaa\x6b\xb3\x4e\xa1\x47", /* "可用法術：" */
 	"\xac\x4f", /* "是" */
-	"No",
+	"\xa7\x5f", /* "否" */
 };
 
 static const StringListProvider kEoB1MenuStringsSpellsDOSChineseProvider = { ARRAYSIZE(kEoB1MenuStringsSpellsDOSChinese), kEoB1MenuStringsSpellsDOSChinese };
@@ -512,7 +512,7 @@ static const char *const kEoB1MenuStringsHeadDOSChinese[3] = {
 static const StringListProvider kEoB1MenuStringsHeadDOSChineseProvider = { ARRAYSIZE(kEoB1MenuStringsHeadDOSChinese), kEoB1MenuStringsHeadDOSChinese };
 
 static const char *const kEoB1MenuStringsPoisonDOSChinese[1] = {
-	"Poisoned party\rmembers will die!\rRest anyway?",
+	"\xa4\xa4\xac\x72\xb6\xa4\xad\xfb\r\xb1\x4e\xb7\x7c\xa6\xba\xa4\x60\xa1\x49\r\xa4\xb4\xad\x6e\xa5\xf0\xae\xa7\xa1\x48", /* "中毒隊員將會死亡！仍要休息？" */
 };
 
 static const StringListProvider kEoB1MenuStringsPoisonDOSChineseProvider = { ARRAYSIZE(kEoB1MenuStringsPoisonDOSChinese), kEoB1MenuStringsPoisonDOSChinese };
@@ -556,13 +556,13 @@ static const StringListProvider kEoB1MenuStringsDefeatDOSChineseProvider = { ARR
 
 static const char *const kEoB1MenuYesNoStringsDOSChinese[2] = {
 	"\xac\x4f", /* "是" */
-	"No",
+	"\xa7\x5f", /* "否" */
 };
 
 static const StringListProvider kEoB1MenuYesNoStringsDOSChineseProvider = { ARRAYSIZE(kEoB1MenuYesNoStringsDOSChinese), kEoB1MenuYesNoStringsDOSChinese };
 
 static const char *const kEoB1CharGuiStringsHpDOSChinese[2] = {
-	"HP",
+	"\xa9\x52", /* "命" */
 	"%3d / %-3d",
 };
 
@@ -578,7 +578,7 @@ static const StringListProvider kEoB1CharGuiStringsWp1DOSChineseProvider = { ARR
 static const char *const kEoB1CharGuiStringsWrDOSChinese[4] = {
 	"\xa4\xa3\xaf\xe0", /* "不能" */
 	"\xb0\xf7", /* "夠" */
-	"NO",
+	"\xa7\x5f", /* "否" */
 	"\xbc\x75\xc3\xc4", /* "彈藥" */
 };
 
@@ -753,7 +753,7 @@ static const char *const kEoB1SpellNamesDOSChinese[51] = {
 	"\xad\x50\xa9\x52\xb6\xcb", /* "致命傷" */
 	"\xb5\x4b\xc0\xbb", /* "焰擊" */
 	"\xb4\x5f\xac\xa1\xb3\x4e", /* "復活術" */
-	"lay on hands",
+	"\xab\xf6\xa4\xe2\xaa\x76\xc0\xf8", /* "按手治療" */
 	"",
 	"",
 	"",
@@ -767,7 +767,7 @@ static const char *const kEoB1MagicStrings1DOSChinese[6] = {
 	"\xac\x49\xa6\xb9\xaa\x6b\xb3\x4e\xbb\xdd\xaa\xc5\xa4\xe2\xa1\x43\r", /* "施此法術需空手。" */
 	"\xa4\xa3\xaf\xe0\xa6\x50\xae\xc9\xac\x49\xa8\xe2\xad\xd3\xa6\xb9\xc3\xfe\xaa\x6b\xb3\x4e\xa1\x43\r", /* "不能同時施兩個此類法術。" */
 	"%s \xac\x49\xae\x69 %s\xa1\x43\r", /* "施展。" */
-	"ok\r",
+	"\xa6\x6e\r", /* "好" */
 };
 
 static const StringListProvider kEoB1MagicStrings1DOSChineseProvider = { ARRAYSIZE(kEoB1MagicStrings1DOSChinese), kEoB1MagicStrings1DOSChinese };
@@ -782,7 +782,7 @@ static const StringListProvider kEoB1MagicStrings2DOSChineseProvider = { ARRAYSI
 
 static const char *const kEoB1MagicStrings3DOSChinese[6] = {
 	"\xb9\xef\xad\xfe\xa6\xec\xa8\xa4\xa6\xe2\xac\x49\xaa\x6b\xa1\x48", /* "對哪位角色施法？" */
-	"\rok\r",
+	"\r\xa6\x6e\r", /* "好" */
 	"\r\xac\x49\xaa\x6b\xa4\xa4\xa4\xee\xa1\x43\r", /* "施法中止。" */
 	"%s \xaa\xba %s \xaa\x6b\xb3\x4e\xae\xf8\xa5\xa2\xa1\x43\r", /* "的法術消失。" */
 	"%s \xa7\xf0\xc0\xbb\xa9\xc7\xaa\xab\xb8\xa8\xaa\xc5\xa1\x43\r", /* "攻擊怪物落空。" */
@@ -822,7 +822,7 @@ static const char *const kEoB1MagicStrings8DOSChinese[3] = {
 static const StringListProvider kEoB1MagicStrings8DOSChineseProvider = { ARRAYSIZE(kEoB1MagicStrings8DOSChinese), kEoB1MagicStrings8DOSChinese };
 
 static const char *const kEoB1MagicStrings9DOSChinese[1] = {
-	"%s is already protected by stoneskin.\r",
+	"%s\xa4\x77\xb3\x51\xa5\xdb\xbd\xa7\xab\x4f\xc5\x40\xa1\x43\r", /* "已被石膚保護。" */
 };
 
 static const StringListProvider kEoB1MagicStrings9DOSChineseProvider = { ARRAYSIZE(kEoB1MagicStrings9DOSChinese), kEoB1MagicStrings9DOSChinese };
@@ -864,7 +864,7 @@ static const char *const kEoB1ManWordDOSChinese[31] = {
 static const StringListProvider kEoB1ManWordDOSChineseProvider = { ARRAYSIZE(kEoB1ManWordDOSChinese), kEoB1ManWordDOSChinese };
 
 static const char *const kEoB1ManPromptDOSChinese[1] = {
-	"\r\r\r\rOn the page with this symbol...\r\rFind line %d\rEnter word %d\r",
+	"\r\r\r\r\xa6\x62\xbc\xd0\xa6\xb3\xa6\xb9\xb2\xc5\xb8\xb9\xaa\xba\xad\xb6\xa4\x57...\r\r\xa7\xe4\xa8\xec\xb2\xc4%d\xa6\xe6\r\xbf\xe9\xa4\x4a\xb2\xc4%d\xad\xd3\xa6\x72\r", /* "在標有此符號的頁上找到第行輸入第個字" */
 };
 
 static const StringListProvider kEoB1ManPromptDOSChineseProvider = { ARRAYSIZE(kEoB1ManPromptDOSChinese), kEoB1ManPromptDOSChinese };
@@ -880,15 +880,15 @@ static const char *const kEoB1MonsterDistAttStringsDOSChinese[5] = {
 static const StringListProvider kEoB1MonsterDistAttStringsDOSChineseProvider = { ARRAYSIZE(kEoB1MonsterDistAttStringsDOSChinese), kEoB1MonsterDistAttStringsDOSChinese };
 
 static const char *const kEoB1NpcPresetsNamesDOSChinese[9] = {
-	"Anya",
-	"Beohram",
-	"Kirath",
-	"Ileria",
-	"Tyrra",
-	"Tod Uphill",
-	"Taghor",
-	"Dohrum",
-	"Keirgar",
+	"\xa6\x77\xb6\xae", /* "安雅" */
+	"\xb2\xa6\xbc\xda\xa9\xd4\xa9\x69", /* "畢歐拉姆" */
+	"\xb3\xcd\xa9\xd4\xb4\xb5", /* "凱拉斯" */
+	"\xa5\xec\xc1\xa2\xb2\xfa\xb6\xae", /* "伊蕾莉雅" */
+	"\xae\xf5\xa9\xd4", /* "泰拉" */
+	"\xb3\xb3\xbc\x77", /* "陶德" */
+	"\xb6\xf0\xa4\xe0", /* "塔戈" */
+	"\xa6\x68\xad\xdb", /* "多倫" */
+	"\xb3\xcd\xb9\xc5", /* "凱嘉" */
 };
 
 static const StringListProvider kEoB1NpcPresetsNamesDOSChineseProvider = { ARRAYSIZE(kEoB1NpcPresetsNamesDOSChinese), kEoB1NpcPresetsNamesDOSChinese };

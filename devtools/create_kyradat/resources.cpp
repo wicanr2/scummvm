@@ -1755,7 +1755,8 @@ static const ResourceProvider resourceProviders[] = {
 	{ kEoBBaseDscTelptrShpCoords, kEoB1, kPlatformDOS, kNoSpecial, UNK_LANG, &kEoB1DscTelptrShpCoordsDOSProvider },
 	{ kEoBBasePortalSeqData, kEoB1, kPlatformDOS, kNoSpecial, UNK_LANG, &kEoB1PortalSeqDataDOSProvider },
 	{ kEoBBaseManDef, kEoB1, kPlatformDOS, kNoSpecial, EN_ANY, &kEoB1ManDefDOSEnglishProvider },
-	{ kEoBBaseManDef, kEoB1, kPlatformDOS, kNoSpecial, ZH_TWN, &kEoB1ManDefDOSChineseProvider },
+	// Chinese fan translation reuses the English ManDef byte table (data, not strings)
+	{ kEoBBaseManDef, kEoB1, kPlatformDOS, kNoSpecial, ZH_TWN, &kEoB1ManDefDOSEnglishProvider },
 	{ kEoBBaseManWord, kEoB1, kPlatformDOS, kNoSpecial, EN_ANY, &kEoB1ManWordDOSEnglishProvider },
 	{ kEoBBaseManWord, kEoB1, kPlatformDOS, kNoSpecial, ZH_TWN, &kEoB1ManWordDOSChineseProvider },
 	{ kEoBBaseManPrompt, kEoB1, kPlatformDOS, kNoSpecial, EN_ANY, &kEoB1ManPromptDOSEnglishProvider },

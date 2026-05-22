@@ -127,6 +127,7 @@ const Game eob1Games[] = {
 	{ kEoB1, kPlatformDOS, kNoSpecial, DE_DEU },
 	{ kEoB1, kPlatformDOS, kNoSpecial, IT_ITA },
 	{ kEoB1, kPlatformDOS, kOldFloppy, ES_ESP },
+	{ kEoB1, kPlatformDOS, kNoSpecial, ZH_TWN },
 
 	{ kEoB1, kPlatformAmiga, kNoSpecial, EN_ANY },
 	{ kEoB1, kPlatformAmiga, kNoSpecial, DE_DEU },
