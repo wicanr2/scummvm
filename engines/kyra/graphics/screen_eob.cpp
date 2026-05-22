@@ -193,7 +193,11 @@ bool Screen_EoB::init() {
 			if (!f.open("ceob.pat"))
 				return false;
 			_big5.reset(new Graphics::Big5Font());
-			_big5->loadPrefixedRaw(f, 14);
+			// EOB2 CHT shipped 14-row glyphs. EOB1 fan translation re-encodes
+			// the same source font cropped to 10 rows (top/bottom 2 rows trimmed)
+			// so character generation stats and name input stop overlapping the
+			// 8-row ASCII baseline.
+			_big5->loadPrefixedRaw(f, (_vm->game() == GI_EOB1) ? 12 : 14);
 		}
 
 		return true;
